@@ -1,27 +1,31 @@
 # Changelog
 
-All notable changes to ICO Converter are documented in this file.
-
-The project uses [Semantic Versioning](https://semver.org/), and release dates follow the `YYYY-MM-DD` format.
-
 ## [1.0.0] - 2026-11-11
 
-### Added
+### ICO Export
 
-- Initial stable release of ICO Converter.
-- Multi-resolution Windows `.ico` export with selectable `16`, `24`, `32`, `48`, `64`, `128`, `256`, and `512` px frames.
-- PNG, APNG, JPG, JPEG, WEBP, BMP, GIF, TIFF, and ICO input support.
-- Crop, Contain, and Auto-Trim canvas modes.
-- Premultiplied linear-light Lanczos3 resampling with EXIF orientation correction.
-- Background image preparation and cached per-mode export frames.
-- Transparency-aware main preview and pixel-sized `16`, `24`, and `32` px previews.
-- File picker and drag-and-drop image import.
-- Exact output-size estimation and export status details.
-- Minimal light interface with soft shadows and refined typography.
-- Bundled application icon in the native window, header, and About dialog.
-- About dialog with application version, author, output, engine, license, and project link.
-- `Ctrl+O`, `Ctrl+Enter`, and `Esc` keyboard shortcuts.
-- Automated Windows executable releases for version tags.
-- Apache License 2.0 and bundled Inter font license documentation.
+- Export Windows `.ico` files with `16`, `24`, `32`, `48`, `64`, `128`, `256`, and `512` px frames.
+- Choose Crop, Contain, or Auto-Trim canvas modes.
+
+### Image Support
+
+- Import PNG, APNG, JPG, JPEG, WEBP, BMP, GIF, TIFF, and ICO images.
+- Open images with the file picker or drag and drop.
+- Correct EXIF orientation and resize with premultiplied linear-light Lanczos3.
+
+### Preview and Export Details
+
+- View a transparency-aware preview and pixel-sized `16`, `24`, and `32` px previews.
+- See estimated output size and export status.
+
+### Interface
+
+- Includes a minimal light interface and bundled app icon.
+- Provides an About dialog with version, author, output, engine, license, and project details.
+- Supports `Ctrl+O`, `Ctrl+Enter`, and `Esc` shortcuts.
+
+### Release and Licensing
+
+- Automates Windows executable releases for version tags.
 
 [1.0.0]: https://github.com/Sajedur0/Icon-Converter/releases/tag/v1.0.0
